@@ -32,3 +32,5 @@ ROAS looks stronger than ROI because it ignores margin and non-ad costs. And con
     node bin/attention.mjs inspect examples/campaign.json
 
 One campaign cannot show causation or predict the next one. Test small, measure, repeat.
+
+[Repository](https://github.com/mr-arbab/attention-cost-analyzer) · [Online analyzer](https://mr-arbab.github.io/attention-cost-analyzer/) · [Agent Skill](https://www.skills.sh/mr-arbab/attention-cost-analyzer/attention-cost-analyzer) · [Published Explore resource](https://joinphynixclub.com/explore/p/ddd57b05-cbac-4aa7-bc25-c29b56977d5a)

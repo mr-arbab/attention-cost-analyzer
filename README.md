@@ -55,3 +55,10 @@ Add `--json` for the schema 1.0 envelope; `--help` for usage. Browser app: `pyth
 - Attribution is as supplied and does not establish causation. Impressions are not unique people.
 - Scenarios exclude churn, renewals, refunds and timing. Receipts, MRR, run rate, attributed revenue and contribution are distinct; none is net profit.
 - No revenue or growth is promised. No valuation or investment returns.
+
+## Public release
+
+- [Repository](https://github.com/mr-arbab/attention-cost-analyzer)
+- [Online analyzer](https://mr-arbab.github.io/attention-cost-analyzer/)
+- [Agent Skill](https://www.skills.sh/mr-arbab/attention-cost-analyzer/attention-cost-analyzer)
+- [PhynixClub Explore resource](https://joinphynixclub.com/explore/p/ddd57b05-cbac-4aa7-bc25-c29b56977d5a)
