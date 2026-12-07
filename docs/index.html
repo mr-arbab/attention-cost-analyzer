@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Attention Cost Analyzer — PhynixClub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Attention Cost Analyzer</h1>
+  <p>Understand the economics of attention. By <a href="https://joinphynixclub.com" rel="noopener noreferrer">PhynixClub</a>.</p>
+  <p class="note">Everything runs locally. Nothing is stored or sent. Projections are scenarios, not measured outcomes.</p>
+  <button id="demo" type="button">Load synthetic demo</button>
+  <label>Currency <input id="currency" value="USD" maxlength="3" size="4"></label>
+</header>
+<main>
+  <section><h2>Campaign economics</h2><form id="campaign" class="grid"></form><div id="campaign-out" aria-live="polite"></div></section>
+  <section><h2>Funnel &amp; subscription simulator</h2>
+    <p class="note">Use visits, content assets, or paying customers. Use first purchase or the monthly/annual mix.</p>
+    <form id="scenario" class="grid"></form><div id="funnel"></div><div id="scenario-out" aria-live="polite"></div></section>
+  <section><h2>Three scenarios</h2><p class="note">Blank fields inherit the simulator above.</p><form id="three" class="three"></form><div id="three-out"></div></section>
+  <section><h2>Break-even &amp; sensitivity</h2><div id="breakeven-out"></div></section>
+  <section><h2>Channel comparison</h2>
+    <label>Channels JSON (max 20) <textarea id="channels" rows="10" spellcheck="false"></textarea></label>
+    <label>Sort by <select id="sort"></select></label><div id="channels-out"></div></section>
+  <section><h2>Prioritized action plan</h2><div id="plan"></div></section>
+  <section><h2>Export</h2>
+    <button type="button" data-export="md-copy">Copy Markdown</button>
+    <button type="button" data-export="json-copy">Copy JSON</button>
+    <button type="button" data-export="md">Download Markdown</button>
+    <button type="button" data-export="json">Download JSON</button>
+    <p id="export-status" role="status"></p></section>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

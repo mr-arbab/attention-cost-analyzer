@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "sortBy": "cac",
+  "channels": [
+    { "id": "syn-organic", "channel": "Organic video", "type": "organic", "attribution": "last-click", "periodStart": "2026-11-01", "periodEnd": "2026-11-30", "impressions": 500000, "clicks": 6000, "visits": 5500, "signups": 600, "newCustomers": 48, "revenue": 3840, "advertisingSpend": 0, "contentCost": 1800, "distributionCost": 100, "otherCost": 0, "contributionMarginPct": 75 },
+    { "id": "syn-paid", "channel": "Search ads", "type": "paid", "attribution": "last-click", "periodStart": "2026-11-01", "periodEnd": "2026-11-30", "impressions": 120000, "clicks": 3000, "visits": 2800, "signups": 336, "newCustomers": 42, "revenue": 3780, "advertisingSpend": 2400, "contentCost": 200, "distributionCost": 0, "otherCost": 0, "contributionMarginPct": 75 },
+    { "id": "syn-partner", "channel": "Partner referral", "type": "partner", "attribution": "last-click", "periodStart": "2026-11-01", "periodEnd": "2026-11-30", "impressions": 40000, "clicks": 1600, "visits": 1500, "signups": 240, "newCustomers": 36, "revenue": 3240, "advertisingSpend": 0, "contentCost": 150, "distributionCost": 0, "otherCost": 810, "contributionMarginPct": 75 }
+  ]
+}

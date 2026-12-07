@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "assumptions": { "visits": 100000, "signupRatePct": 20, "paidRatePct": 10, "firstPurchase": 29, "acquisitionCost": 5000, "contributionMarginPct": 80 },
+  "scenarios": {
+    "conservative": { "signupRatePct": 10, "paidRatePct": 5 },
+    "base": {},
+    "aggressive": { "signupRatePct": 25, "paidRatePct": 12 }
+  }
+}

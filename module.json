@@ -1,0 +1,16 @@
+{
+  "id": "attention-cost-analyzer",
+  "name": "Attention Cost Analyzer",
+  "organization": "PhynixClub",
+  "version": "0.1.0",
+  "category": "growth-intelligence",
+  "entry": "docs/core.mjs",
+  "schemaVersion": "1.0",
+  "operations": {
+    "inspect": { "input": { "currency": "ISO-4217-style code", "campaign": "object with id, channel, metrics" } },
+    "simulate": { "input": { "currency": "code", "assumptions": "object", "scenarios": "optional {conservative, base, aggressive} overrides" } },
+    "compare": { "input": { "currency": "code", "channels": "1-20 campaign objects", "sortBy": "optional metric" } },
+    "breakeven": { "input": { "currency": "code", "assumptions": "object", "scenarios": "optional overrides" } }
+  },
+  "output": { "schemaVersion": "1.0", "moduleId": "string", "status": "ok | partial | invalid", "results": "object", "findings": "[{severity, code, message}]", "assumptions": "string[]", "limitations": "string[]" }
+}

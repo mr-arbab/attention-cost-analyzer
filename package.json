@@ -1,0 +1,13 @@
+{
+  "name": "attention-cost-analyzer",
+  "version": "0.1.0",
+  "description": "Understand the economics of attention.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhynixClub",
+  "homepage": "https://joinphynixclub.com",
+  "exports": "./docs/core.mjs",
+  "bin": { "attention": "bin/attention.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}

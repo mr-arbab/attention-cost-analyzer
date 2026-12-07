@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "campaign": {
+    "id": "syn-launch-01", "channel": "Newsletter sponsorship (synthetic)", "type": "paid", "attribution": "last-click",
+    "periodStart": "2026-11-01", "periodEnd": "2026-11-30",
+    "impressions": 200000, "clicks": 4000, "visits": 3600, "uniqueVisitors": 3100, "signups": 450, "newCustomers": 54,
+    "revenue": 4860, "advertisingSpend": 1500, "contentCost": 400, "distributionCost": 100, "otherCost": 0,
+    "contributionMarginPct": 75
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "currency": "USD",
+  "assumptions": { "payingCustomers": 1000, "monthlySharePct": 60, "monthlyPrice": 20, "annualPrice": 39, "acquisitionCost": 5000, "contributionMarginPct": 80 }
+}
